@@ -1,0 +1,408 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+}
+
+.firstP-con{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    position: relative;
+    overflow: hidden;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+}
+a{
+    text-align: center;
+}
+.firstP-btn{
+    z-index: 2;
+    opacity: 0;
+    animation: fadeInbtn 1.5s ease-in 3s forwards;
+}
+@keyframes fadeInbtn{
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.firstP-btn a{
+    color: rgba(255, 255, 255, 0.731);
+    padding: 15px 40px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 45px;
+    font-family: 'Playfair Display', serif;
+    transition: 0.4s ease;
+    text-decoration: none;
+}
+.firstP-btn a:hover{
+    background-color: rgba(240, 248, 255, 0.564);
+    border-color: rgba(240, 248, 255, 0.614);
+    transform: scale(1.1);
+}
+
+.firstP-vid{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    background-color: black;
+}
+.firstP-vid video{
+    height: 100vh;
+    width: 100%;
+    object-fit: contain;
+    background-repeat: no-repeat;
+    display: block;
+}
+/* about me section-styles */
+
+.cV1{
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    background-color: #dcdcdc;
+}
+.cover1{
+    flex: 1;
+    background-image: url(images/p2.png);
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #dcdcdc;
+}
+.content{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 5%;
+}
+
+.margin{
+    width: 100%;
+    height: 5vh;
+    background-color: #000000;
+}
+
+/* interests section */
+.gallery-row{
+    display: flex;
+    width: 100%;
+    gap: 10px;
+    background-color: #000000;
+}
+
+
+/* interest gallery section */
+.pic-box{
+    position: relative;
+    flex: 1;
+    overflow: hidden;
+    display: block;
+    text-decoration: none;
+}
+.pic-box img{
+    width: 100%;
+    height: 350px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    transition: transform 0.5s ease;
+}
+
+/* hidden overlay */
+.overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    opacity: 0;
+    transition: 0.4s ease;
+}
+.overlay span{
+    color: rgb(238, 238, 244);
+    text-decoration: none;
+    font-family: 'Anton', serif;
+    font-size: 25px;
+
+    /* the box style */
+    border: 2px solide white;
+    padding: 10px 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+
+    /* THE ROUND EDGES */
+    border-radius: 40px;
+    display: inline-block;
+}
+
+/* HOVER AFFECT */
+.pic-box:hover .overlay{
+    opacity: 1;
+}
+.pic-box:hover img{
+    transform: scale(1.1);
+}
+.overlay span:hover{
+    background-color: rgba(255, 255, 255, 0.527);
+    transition: o.3s ease;
+}
+
+
+/* INFO SECTION */
+.info-sec{
+    display: flex;
+    background-color: black;
+    color: white;
+    padding: 60px 8%;
+    gap : 40px;
+    align-items: flex-start;
+}
+.info-title{
+    flex: 1.2;
+}
+.info-title h1{
+    font-family: 'playfair display', serif;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+.uderline{
+    width: 80px;
+    height: 2px;
+    background-color: #555;
+}
+.info-text{
+    flex: 1;
+}
+.info-text h3{
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    font-family: 'playfair display', serif;
+}
+
+.btn{
+    margin-top: 30px;
+}
+.btn a{
+    display: inline-block;
+    padding: 12px 30px;
+    border: 2px solid rgb(0, 0, 0);
+    text-decoration: none;
+    font-family: 'playfair display', serif;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.4s ease;
+}
+.btn a:hover{
+    background-color: rgba(217, 2, 2, 0.779);
+    color: rgb(255, 255, 255);
+    transform: translate(-5px);
+}
+
+/* CONTENT SECTION */
+.con1{
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    background-color: #ffffff;
+}
+.pic1{
+    flex: 1;
+    background-image: url(images/a2.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: #ffffff;
+}
+
+/* PAGE1 ME styles */
+.video-me{
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    background-color: #04060a;
+    align-items: stretch;
+    padding: 0;
+}
+
+.vid-info {
+    color: white;
+    padding: 100px;
+    padding-left: 20px;
+    padding-right: 50px;
+    font-family: 'playfair display', serif;
+    flex: 2;          /* add this */
+    min-width: 0;     /* add this */
+    position: relative; /* CRITICAL: This is the anchor for the button */
+}
+.video-box {
+    flex: 3;       /* video takes 3 parts */
+    height: 100%;
+    overflow: hidden;
+}
+.video-box video{
+    width: 100%;
+    height: 100%;
+    background-size: contain;
+    background-repeat: no-repeat;
+    display: block;
+}
+
+.vid-info h1{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.vid-info h3{
+    margin: 0;
+    font-size: 15px;
+    font-weight: 400;
+    border-bottom:1px dashed white;
+    padding-bottom: 5px;
+    padding-top: 15px;
+}
+.vid-info p{
+    font-size: 14px;
+    padding-top: 25px;
+    line-height: 1.8;
+    text-align: justify;
+    opacity: 0.8;
+}
+/* nav button */
+.back-nav {
+    position: absolute; /* Lifts the button out of the text flow */
+    top: 20px;          /* Distance from the top of the vid-info box */
+    right: 20px;        /* Pin to the top-right corner of the text section */
+}
+
+.back-icon {
+    width: 55px;        /* Keeping it small and elegant */
+    height: auto;
+    filter: invert(1);  /* Makes the button white if the image is black */
+    transition: 0.3s;
+}
+
+.back-icon:hover {
+    opacity: 0.6;
+    transform: scale(1.1);
+}
+
+/* page2 styles */
+
+.hobbies{
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    background-color: #f4f4f4;
+    align-items: stretch;
+    padding: 0;
+}
+.hobb-info{
+    color: #c70003;
+    padding: 100px;
+    padding-left: 20px;
+    padding-right: 50px;
+    font-family: 'playfair display', serif;
+    flex: 2;
+    min-width: 0;
+    position: relative;
+}
+.hobb-box{
+    flex: 3;
+    height: 100%;
+    overflow: hidden;
+    position: relative;
+}
+.hobb-box::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 20%;
+    height: 100%;
+    background-color:c70003;
+    z-index: 1;
+}
+.hobb-box video{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.hobb-info h1{
+    font-size: 40px;
+    margin-bottom: 20px;
+    text-align: center;
+    margin-top: 15px;
+}
+.hobb-info h3{
+    margin: 0;
+    font-size: 15px;
+    font-weight: 400;
+    border-bottom:1px solid #c70003;
+    padding-bottom: 5px;
+    padding-top: 15px;
+}
+
+/* Interest/ page3 style section */
+.vid-sea{
+    position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    overflow: hidden;
+}
+.sea-info{
+    color: rgb(2, 25, 171);
+    padding: 100px;
+    padding-left: 20px;
+    padding-right: 50px;
+    font-family: 'playfair display', serif;
+}
+.sea-info h1{
+    font-size: 40px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.sea-info p{
+    font-size: 14px;
+    padding-top: 25px;
+    line-height: 1.8;
+    text-align: justify;
+    opacity: 0.8;
+}
+
+/* footer */
+.site-footer {
+    background-color: #04060a; /* Match your dark background */
+    color: #555;               /* Subdued grey so it doesn't distract */
+    padding: 40px 0;
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    border-top: 1px solid #222; /* A very subtle line to separate it */
+}
+
+.footer-content p {
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
